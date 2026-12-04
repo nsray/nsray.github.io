@@ -1,0 +1,16 @@
+{
+  "name": "nsray-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nabajit Shivam Ray — links page. Sources in src/ (TypeScript); ships a minified bundle (assets/app.min.js) so view-source stays minimal. Not source hiding — see README.",
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "python3 scripts/verify_instructions.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@gumlet/player.js": "^3.0.11",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}
