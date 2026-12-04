@@ -1,0 +1,42 @@
+# One-shot, on-demand purge of the github-pages deployment history.
+# Safe: triggers ONLY via the "Run workflow" button (workflow_dispatch) — never on push.
+# It deletes deployment RECORDS (metadata) only. The website code and the live
+# Pages site are untouched; future pushes create fresh deployment entries.
+name: Purge github-pages deployment history
+on:
+  workflow_dispatch:
+
+permissions: read-all
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: write
+      administration: write
+      contents: read
+    steps:
+      - name: List deployments before
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/deployments" --paginate -q '.[] | "\(.id)  \(.environment)  \(.created_at)"'
+          echo "total: $(gh api "repos/${{ github.repository }}/deployments" --paginate -q 'length')"
+      - name: Delete ALL github-pages deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh api "repos/${{ github.repository }}/deployments" --paginate -q '.[] | select(.environment == "github-pages") | .id')
+          if [ -z "$ids" ]; then echo "Nothing to delete."; exit 0; fi
+          for id in $ids; do
+            if gh api -X DELETE "repos/${{ github.repository }}/deployments/$id" >/dev/null 2>/tmp/err; then
+              echo "deleted: $id"
+            else
+              echo "FAILED to delete $id: $(head -c 200 /tmp/err)"
+            fi
+          done
+      - name: Verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "remaining deployments: $(gh api "repos/${{ github.repository }}/deployments" --paginate -q 'length')"
