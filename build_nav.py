@@ -36,7 +36,7 @@ NAV_START = "<!-- site-nav:start -->"
 NAV_END = "<!-- site-nav:end -->"
 
 # Pages that must not receive the dock (see module docstring).
-SKIP = {"index.html", "404.html"}
+SKIP = {"index.html", "404.html", "instructions/index.html"}
 
 # (key, label, href, title)
 NAV_LINKS: tuple[tuple[str, str, str, str], ...] = (
@@ -112,7 +112,7 @@ def build_sitemap() -> str:
 
     for p in sorted(ROOT.rglob("index.html")):
         rel = p.relative_to(ROOT).as_posix()
-        if rel in {"index.html"}:  # root redirect shell, not an indexable route
+        if rel in {"index.html", "instructions/index.html"}:  # redirect shells, not indexable routes
             continue
         route = ("/" + rel[: -len("index.html")]).rstrip("/") or "/"
         if route not in seen:

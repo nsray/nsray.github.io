@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAV_START = "<!-- site-nav:start -->"
-SKIP_NAV = {"index.html", "404.html"}
+SKIP_NAV = {"index.html", "404.html", "instructions/index.html"}
 
 
 def fail(message: str) -> int:
@@ -54,7 +54,7 @@ def verify_connected_pages() -> int:
     missing = []
     for page in ROOT.rglob("index.html"):
         rel = page.relative_to(ROOT).as_posix()
-        if rel in {"index.html"}:
+        if rel in {"index.html", "instructions/index.html"}:
             continue
         route = ("/" + rel[: -len("index.html")]).rstrip("/") or "/"
         if route not in listed:
