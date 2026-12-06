@@ -26,19 +26,6 @@ export const INSTRUCTIONS_HTML = `
         </nav>
     </header>
 
-    <div class="notice-marquee" role="region" aria-label="Site notice">
-        <div class="notice-marquee-track">
-            <div class="notice-marquee-set">
-                <span class="notice-marquee-item">nsray.github.io — repository archived. No further commits will be pushed.</span>
-                <span class="notice-marquee-item">Latest build &amp; all future releases → <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer">ick-projects.vercel.app</a></span>
-            </div>
-            <div class="notice-marquee-set" aria-hidden="true">
-                <span class="notice-marquee-item">nsray.github.io — repository archived. No further commits will be pushed.</span>
-                <span class="notice-marquee-item">Latest build &amp; all future releases → <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1">ick-projects.vercel.app</a></span>
-            </div>
-        </div>
-    </div>
-
 <main class="inst-shell" aria-label="Official Instructions">
   <section class="inst-card">
     <h1>INSTRUCTIONS FILE FOR NABAJIT SHIVAM RAY&rsquo;S PUBLIC GITHUB &amp; OFFICIAL DIGITAL ESTATE</h1>
