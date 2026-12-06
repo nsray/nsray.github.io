@@ -26,6 +26,23 @@ export const INSTRUCTIONS_HTML = `
         </nav>
     </header>
 
+    <div class="notice-marquee" role="region" aria-label="Archive notice">
+        <div class="notice-marquee-track">
+            <div class="notice-marquee-set">
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer">ICK Projects</a></span>
+            </div>
+            <div class="notice-marquee-set" aria-hidden="true">
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1">ICK Projects</a></span>
+                <span class="notice-marquee-item">This website is no longer active &mdash; it is an archive. Visit our new website &rarr; <a class="notice-marquee-link" href="https://ick-projects.vercel.app" target="_blank" rel="noopener noreferrer" tabindex="-1">ICK Projects</a></span>
+            </div>
+        </div>
+    </div>
+
 <main class="inst-shell" aria-label="Official Instructions">
   <section class="inst-card">
     <h1>INSTRUCTIONS FILE FOR NABAJIT SHIVAM RAY&rsquo;S PUBLIC GITHUB &amp; OFFICIAL DIGITAL ESTATE</h1>
