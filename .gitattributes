@@ -1,0 +1,7 @@
+# Keep GitHub's language meter focused on the real source of this site.
+# The WASM engine is compiled from src/particles.cpp, so its bytes count as C++.
+*.html linguist-detectable=false
+**/*.html linguist-detectable=false
+assets/app.min.js linguist-detectable=false
+css/style.min.css linguist-detectable=false
+assets/particles.wasm linguist-language=C++
