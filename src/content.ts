@@ -160,7 +160,7 @@ export const HOME_HTML = `
     </main>
 
     <footer class="site-footer">
-        <p class="footer-line"><a class="claude-credit" href="https://claude.ai" target="_blank" rel="noopener"><img class="claude-mark" src="/assets/claude-logo.png" alt="" width="20" height="20" decoding="async" draggable="false">Built with Claude</a></p>
+           <p class="footer-line"><a class="claude-credit" href="https://claude.ai" target="_blank" rel="noopener"><img class="claude-mark" src="/claude-logo.png" alt="" width="20" height="20" decoding="async" draggable="false">Built with Claude</a></p>
     </footer>
 `;
 
@@ -191,7 +191,7 @@ export const NOT_FOUND_HTML = `
 
     <footer class="site-footer nf-footer">
         <a class="nf-ghost nf-home-left" href="/en">&larr; Return to Home</a>
-        <p class="footer-line nf-foot-center"><a class="claude-credit" href="https://claude.ai" target="_blank" rel="noopener"><img class="claude-mark" src="/assets/claude-logo.png" alt="" width="20" height="20" decoding="async" draggable="false">Built with Claude</a></p>
+                <p class="footer-line nf-foot-center"><a class="claude-credit" href="https://claude.ai" target="_blank" rel="noopener"><img class="claude-mark" src="/claude-logo.png" alt="" width="20" height="20" decoding="async" draggable="false">Built with Claude</a></p>
         <span aria-hidden="true"></span>
     </footer>
 `;
